@@ -1,6 +1,7 @@
 # Site settings
-title: "Mi Blog de Yarithza Luz"
-description: "Mi primer blog con Jekyll"
+title: "Mi Blog de Yarithza"
+author: "Yarithza Luz Fuentes Ccama"
+description: "Mi primer blog con Jekyll y GitHub Pages"
 permalink: ':title:output_ext'
 baseurl: "/" # the subpath of your site, e.g. /blog
 url: "https://the-mvm.github.io" # the base hostname & protocol for your site, e.g. http://example.com
