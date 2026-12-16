@@ -1,7 +1,7 @@
 # Site settings
-title: "Mi Blog de Yarithza"
+title: "Mente Artificial para todos"
 author: "Yarithza Luz Fuentes Ccama"
-description: "Mi primer blog con Jekyll y GitHub Pages"
+description: "Explorando el presente y futuro de la Inteligencia Artificial de forma sencilla"
 permalink: ':title:output_ext'
 baseurl: "/" # the subpath of your site, e.g. /blog
 url: "https://the-mvm.github.io" # the base hostname & protocol for your site, e.g. http://example.com
