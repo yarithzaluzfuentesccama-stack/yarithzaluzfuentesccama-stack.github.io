@@ -5,7 +5,7 @@ show_date: true
 title:  Ética y responsabilidad en el uso de la IA
 date:   2021-03-18 15:14:20 -0600
 description: "Inspired by Deep Mind's astonishing feats of having their Alpha Go, Alpha Zero and Alpha Star programs learn (and be amazing at it) Go, Chess, Atari games and lately Starcraft; I set myself to the task of programming a neural network that will learn by itself how to play the ancient game of tic tac toe. How hard could it be?"
-img: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3nNFWfKyAQazlMD3KxrKpEVQI0jA8aqYL6nvRdC7Uqg&s=10
+img: https://cdn.pixabay.com/photo/2019/06/06/16/02/technology-4256272_1280.jpg
 tags: [machine learning, artificial intelligence, reinforcement learning, coding, python]
 author: Armando Maynez
 github: amaynez/TicTacToe/
