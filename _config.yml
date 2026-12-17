@@ -2,7 +2,7 @@
 title: "Mente Artificial para todos"
 author: "Yarithza Luz Fuentes Ccama"
 description: "Explorando el presente y futuro de la Inteligencia Artificial de forma sencilla"
-permalink: ':title:output_ext'
+permalink: https://pixabay.com/es/illustrations/inteligencia-artificial-neuronas-10509632/
 baseurl: "/" # the subpath of your site, e.g. /blog
 url: "https://the-mvm.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 logo-icon: "/assets/img/branding/MVM-symbol.svg"
