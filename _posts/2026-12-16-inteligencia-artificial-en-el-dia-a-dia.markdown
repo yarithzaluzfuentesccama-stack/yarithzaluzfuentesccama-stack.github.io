@@ -4,7 +4,7 @@ title: "La Inteligencia Artificial en el día a día"
 date: 2026-12-16
 author: "Yarithza Luz Fuentes Ccama"
 categories: [tecnologia, IA]
-image: https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200
+image:image: https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1200
 tags: [inteligencia-artificial, machine-learning]
 ---
 
