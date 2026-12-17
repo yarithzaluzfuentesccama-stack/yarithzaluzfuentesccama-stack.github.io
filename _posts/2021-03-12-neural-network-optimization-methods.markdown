@@ -2,7 +2,7 @@
 layout: post
 read_time: true
 show_date: true
-title:  Neural Network Optimization Methods and Algorithms
+title: Carros Automaticos
 date:   2021-03-12 13:32:20 -0600
 description: Some neural network optimization algorithms mostly to implement momentum when doing back propagation.
 img: [posts/20210312/nnet_optimization.jpg](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6lX-3Z5fprSrSA9zDI0UnYICn8R2Lqa1w2a-eWVBrOA&s=10)
